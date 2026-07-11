@@ -1,0 +1,1 @@
+Create a modern DevConf 2026 highlight section with conference stats and a Register Now button using HTML and CSS.
